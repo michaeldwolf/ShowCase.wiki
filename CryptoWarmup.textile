@@ -55,7 +55,7 @@ check(black,color)
 ***
 
 Deliverable 3.  Screenshot showing your image displays of color and black and white images that are similar to the ones shown below (2 points).
- !https://drive.google.com/file/d/10Jo1ZLLgChSGbvbJB-59nJm-bGtIfL8u/view?usp=sharing(Image1)!
+ !https://drive.google.com/uc?export=view&id=10Jo1ZLLgChSGbvbJB-59nJm-bGtIfL8u!
  
 
 
