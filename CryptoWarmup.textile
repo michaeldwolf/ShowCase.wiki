@@ -1,6 +1,9 @@
 Deliverable 1.  Your script/method for encrypting and preparing the encrypted image for viewing by putting back the original bitmap header (2 points).
 
+***
+
 Deliverable 2.  Your script for your display html files (1 point).
+
 import os
 black = "shield_black.bmp"
 color = "shield_color.bmp"
@@ -49,6 +52,8 @@ def check(color1,color2):
        #os.system(openssl x color)
 check(black,color)
 
+***
+
 Deliverable 3.  Screenshot showing your image displays of color and black and white images that are similar to the ones shown below (2 points).
  
  
@@ -65,6 +70,8 @@ Deliverable 4.  Which ciphers leaked the most information?  Why might that be?  
 This is a major shortcoming of using blowfish with ecb. ECB will only take the data that you have provided if it fits within one block and repeat it ten times. This is hardly secure, looking at the image above the champain shield is clearly recognisable and the only thing that has appeared to change is the color has changed hues. The original information in other contexts could easily be retrieved and as such bf-ecb should not be considered a secure cipher. Compared to cbc each block has an xor function applied to resulting in each block depending on the output of the previous one this is more secure than simply taking the same block and encrypting it ten times.
 
 bf-ecb
+
+***
 
 Deliverable 5 Challenge.  Investigate the openssl ciphers command and modify ciphers.txt to include any other symmetric ciphers that were not included in the original file.  Provide a list of the new ciphers and a screenshot showing the encrypted image view of one of the new ones. (1 point)
 
