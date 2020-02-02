@@ -1,0 +1,76 @@
+Deliverable 1.  Your script/method for encrypting and preparing the encrypted image for viewing by putting back the original bitmap header (2 points).
+
+Deliverable 2.  Your script for your display html files (1 point).
+import os
+black = "shield_black.bmp"
+color = "shield_color.bmp"
+ciphers = ["aes-128-cbc",
+"aes-256-cbc",
+"des",
+"des-ede",
+"des-ede3",
+"des-ofb",
+"aes-128-ecb",
+"aes-256-ecb",
+"des-cbc",
+"des-ede-cbc",
+"des-ede3-cbc",
+"des3",
+"aes-192-cbc",
+"des-cfb",
+"des-ede-cfb",
+"des-ede3-cfb",
+"aes-192-ecb",
+"des-ede-ofb",
+"des-ecb",
+"des-ede3-ofb",
+"seed-ecb",
+"seed-cfb",
+]
+#Iterate through the list
+def check(color1,color2):
+   for x in ciphers:
+       pwd = "Champlain"
+       print("[+] Encrypted with", x)
+       ssl = f"openssl enc -{x} -k {pwd} -in {color1} -out final1"
+       os.system(ssl)
+       ssl = f"openssl enc -{x} -k {pwd} -in {color2} -out final2"
+       os.system(ssl)
+       dd = f"dd conv=notrunc if=final1 of=color1.bmp bs=1 count=54"
+       os.system(dd)
+       dd = f"dd conv=notrunc if=final2 of=color2.bmp bs=1 count=54"
+       os.system(dd)
+       html = "<div><img src=final1</div>"
+       html2 = "<div><img src=final2</div>"
+       os.system(f"cp {html1} black_enc.html")
+       os.system(f"cp {html2} color_enc.html")
+       os.system("cp final1 /var/www/html/black_enc.html")
+       os.system("cp final2 /var/www/html/color_enc.html")
+       #os.system(openssl x color)
+check(black,color)
+
+Deliverable 3.  Screenshot showing your image displays of color and black and white images that are similar to the ones shown below (2 points).
+ 
+ 
+
+
+
+ 
+
+
+Deliverable 4.  Which ciphers leaked the most information?  Why might that be?  This is not a brief answer and will require research.  Please please include your sources (2 points).
+
+“First of all, every block of data is encrypted with only the message and key as input. Suppose you encrypt the text “HELLOYOU” with a 64-bit block size algorithm (like blowfish). This would fit perfectly inside one block since it’s 8 bytes (or 64 bits) long. Now this text is repeated 10 times, this means that your encrypted code will consists of 10 time the same encrypted output” -- https://adayinthelifeof.nl/2010/12/08/encryption-operating-modes-ecb-vs-cbc/
+
+This is a major shortcoming of using blowfish with ecb. ECB will only take the data that you have provided if it fits within one block and repeat it ten times. This is hardly secure, looking at the image above the champain shield is clearly recognisable and the only thing that has appeared to change is the color has changed hues. The original information in other contexts could easily be retrieved and as such bf-ecb should not be considered a secure cipher. Compared to cbc each block has an xor function applied to resulting in each block depending on the output of the previous one this is more secure than simply taking the same block and encrypting it ten times.
+
+bf-ecb
+
+Deliverable 5 Challenge.  Investigate the openssl ciphers command and modify ciphers.txt to include any other symmetric ciphers that were not included in the original file.  Provide a list of the new ciphers and a screenshot showing the encrypted image view of one of the new ones. (1 point)
+
+
+"seed-ecb",
+"Seed-cfb",
+
+
+ 
