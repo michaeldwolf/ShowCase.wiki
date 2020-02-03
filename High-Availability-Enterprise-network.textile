@@ -1,0 +1,59 @@
+https://www.itzgeek.com/how-tos/linux/centos-how-tos/configure-high-avaliablity-cluster-on-centos-7-rhel-7.html
+
+
+
+Run the below command to get detailed information about the cluster, including its resources, pacemaker status, and nodes details.
+pcs status
+
+
+ verify the LVM we created on node1 is available to you on another node using below command.
+lvdisplay /dev/vg_apache/lv_apache
+F disk -l | grep sdb
+
+Virtual ip 
+
+
+
+
+
+
+Pcs cluster status
+Pcs status
+
+Curl the page from the opposite box than what is running in the cluster 
+Ex web02.local is running curl from web01.local
+
+
+
+
+
+
+
+
+
+
+
+
+
+Host Name
+IP Address
+OS
+Purpose
+web01.local
+10.0.4.7
+CentOS 7
+Cluster Node 1
+web02.local
+10.0.4.9
+Cluster Node 2
+iscsi-server.local
+10.0.4.10
+iSCSI Shared Storage
+192.168.1.100
+Virtual Cluster IP (Apache)
+!https://drive.google.com/uc?export=view&id=16Nu8I1GPYqB5gBh4_nEZU13lrb0RLzqb!
+
+!https://drive.google.com/uc?export=view&id=1w15AjPNJu9aUcp3KGKF9xKICoyMnlbeW!
+
+
+
