@@ -82,3 +82,5 @@ We will use a bad user agent test to verify that Suricata is running and logging
 Will report and log due to an user agent that matches known bad signatures. 
 What this rule says is: "Any time Suricata sees the HTTP user-agent string "BlackSun" please alert me. User-agent strings are sometimes used by malware authors as an authentication token -- the command-and-control server will not issue commands to computers that make requests of it unless the correct user-agent string is specified by the client in the HTTP session.
 ![](https://drive.google.com/uc?export=view&id=1QnsyNyr1tE-cYNCbTlYBhpoF0DxBsu0g)
+
+![](https://drive.google.com/uc?export=view&id=1MNdcmvpUxS9erxdSM_o5ovtx9b04bmQg)
