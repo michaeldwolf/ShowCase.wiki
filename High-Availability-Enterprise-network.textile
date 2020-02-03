@@ -28,11 +28,7 @@ Ex web02.local is running curl from web01.local
 
 
 
-
-
-
-
-
+!https://drive.google.com/uc?export=view&id=1w15AjPNJu9aUcp3KGKF9xKICoyMnlbeW!
 
 
 Host Name
@@ -53,7 +49,6 @@ iSCSI Shared Storage
 Virtual Cluster IP (Apache)
 !https://drive.google.com/uc?export=view&id=16Nu8I1GPYqB5gBh4_nEZU13lrb0RLzqb!
 
-!https://drive.google.com/uc?export=view&id=1w15AjPNJu9aUcp3KGKF9xKICoyMnlbeW!
 
 
 
