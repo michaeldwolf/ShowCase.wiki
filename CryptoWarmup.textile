@@ -55,8 +55,9 @@ check(black,color)
 ***
 
 Deliverable 3.  Screenshot showing your image displays of color and black and white images that are similar to the ones shown below (2 points).
- !https://drive.google.com/uc?export=view&id=10Jo1ZLLgChSGbvbJB-59nJm-bGtIfL8u!
- !https://drive.google.com/uc?export=view&id=1OLimotQ-eKT253ZupRJ2_7MpMmwhFXMw!
+ !https://drive.google.com/uc?export=view&id=1BGIb3di3ZO36nhiuLPelcbuqvECOoUhb!
+ 
+ 
 
 
 
@@ -64,7 +65,7 @@ Deliverable 3.  Screenshot showing your image displays of color and black and wh
 
 
 Deliverable 4.  Which ciphers leaked the most information?  Why might that be?  This is not a brief answer and will require research.  Please please include your sources (2 points).
-
+!https://drive.google.com/uc?export=view&id=1OLimotQ-eKT253ZupRJ2_7MpMmwhFXMw!
 “First of all, every block of data is encrypted with only the message and key as input. Suppose you encrypt the text “HELLOYOU” with a 64-bit block size algorithm (like blowfish). This would fit perfectly inside one block since it’s 8 bytes (or 64 bits) long. Now this text is repeated 10 times, this means that your encrypted code will consists of 10 time the same encrypted output” -- https://adayinthelifeof.nl/2010/12/08/encryption-operating-modes-ecb-vs-cbc/
 
 This is a major shortcoming of using blowfish with ecb. ECB will only take the data that you have provided if it fits within one block and repeat it ten times. This is hardly secure, looking at the image above the champain shield is clearly recognisable and the only thing that has appeared to change is the color has changed hues. The original information in other contexts could easily be retrieved and as such bf-ecb should not be considered a secure cipher. Compared to cbc each block has an xor function applied to resulting in each block depending on the output of the previous one this is more secure than simply taking the same block and encrypting it ten times.
@@ -74,7 +75,7 @@ bf-ecb
 ***
 
 Deliverable 5 Challenge.  Investigate the openssl ciphers command and modify ciphers.txt to include any other symmetric ciphers that were not included in the original file.  Provide a list of the new ciphers and a screenshot showing the encrypted image view of one of the new ones. (1 point)
-
+!https://drive.google.com/uc?export=view&id=10Jo1ZLLgChSGbvbJB-59nJm-bGtIfL8u!
 
 "seed-ecb",
 "Seed-cfb",
